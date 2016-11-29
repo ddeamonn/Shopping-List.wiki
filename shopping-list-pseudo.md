@@ -1,6 +1,6 @@
-shopingListManager.addShopping(shoppingListEntity) {
+shoppingListManager.addShopping(shoppingListEntity) {
 
-Product product =ShoppoingListEntity.getProduct();
+Product product =ShoppingListEntity.getProduct();
 <br>
 **productManager.addProduct(product);**
 <br>
@@ -9,8 +9,8 @@ Product product =ShoppoingListEntity.getProduct();
 shoppingListDetails = new ShoppingListDetails (
 	shoppingListEntityID, 
 	product.productID,
-	 product.price, 
-	product productQty);
+	product.price, 
+	product.productQty);
 <br>
 shoppingListDetailsManager.addShoppingListDetails(shoppingListDetails);
 <br>
