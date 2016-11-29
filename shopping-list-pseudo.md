@@ -1,9 +1,9 @@
 shopingListManager.addShopping(shoppingListEntity) {
 
 Product product =ShoppoingListEntity.getProduct();
-productManager.addProduct(product);
+**productManager.addProduct(product);**
 
-shoppingListEntityManager.addShopping(shoppingListEntity);
+**shoppingListEntityManager.addShopping(shoppingListEntity);**
 
 shoppingListDetails = new ShoppingListDetails (
 	shoppingListEntityID, 
@@ -12,7 +12,7 @@ shoppingListDetails = new ShoppingListDetails (
 	product productQty);
 
 shoppingListDetailsManager.addShoppingListDetails(shoppingListDetails);
-}
+<br>}
 
 Product entity has attributes: 
-price, quantity from DB table shopping_list_details  
+**price, quantity from DB table shopping_list_details**  
