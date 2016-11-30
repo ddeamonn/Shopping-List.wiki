@@ -9,12 +9,12 @@ Product product =ShoppingListEntity.getProduct();
 shoppingListDetails = new ShoppingListDetails (
 	shoppingListEntityID, 
 	product.productID,
-	product.price, 
-	product.productQty);
+	shoppingListEntity.price, 
+	shoppingListEntity.productQty);
 <br>
 shoppingListDetailsManager.addShoppingListDetails(shoppingListDetails);
 <br>
 }
 <br>
-Product entity has attributes: 
-**price, quantity from DB table shopping_list_details**  
+ShoppingListEntity entity has attributes: 
+**productPrice, productQuantity from DB table shopping_list_details**  
